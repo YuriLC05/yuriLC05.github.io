@@ -1,0 +1,5 @@
+usuario_nome = input("digite seu nome completo: ")
+tamanho_nome = len(usuario_nome)
+print(f"seu nome tem {tamanho_nome} caracteres.")
+nome_maiusculo = usuario_nome.upper()
+print(f"seu nome em letras maiúsculas é: {nome_maiusculo}")

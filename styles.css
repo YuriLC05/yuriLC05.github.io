@@ -1,0 +1,80 @@
+:root{
+  --bg:#0b0c0f;
+  --ui:#13151a;
+  --text:#e9edf1;
+  --muted:#a6b0bb;
+  --brand:#6ea8fe;
+  --line:#1e2230;
+  --card:#10131a;
+}
+:root.light{
+  --bg:#ffffff;
+  --ui:#f6f7f9;
+  --text:#0b0c0f;
+  --muted:#626d7a;
+  --brand:#0d6efd;
+  --line:#e8ebf0;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  background:linear-gradient(180deg,var(--bg),var(--ui) 100%);
+  color:var(--text);
+}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-header{
+  position:sticky;top:0;z-index:20;
+  background:rgba(16,18,26,.6);backdrop-filter:saturate(1.2) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+:root.light .site-header{background:rgba(255,255,255,.7)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:700;font-size:18px;color:var(--text);text-decoration:none}
+.nav{display:flex;gap:16px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+.nav a:hover{color:var(--text);background:var(--ui)}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 14px;border-radius:10px;text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--brand);border-color:transparent;color:#fff}
+.btn.ghost{background:transparent}
+.hero{padding:96px 0;background:
+ radial-gradient(600px 200px at 20% 10%,rgba(110,168,254,.15),transparent),
+ radial-gradient(600px 200px at 80% 0%,rgba(110,168,254,.12),transparent)}
+.hero-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.hero-text h1{margin:0 0 10px;font-size:44px;line-height:1.05}
+.hero-text p{margin:0 0 18px;color:var(--muted);max-width:56ch}
+.cta{display:flex;gap:12px}
+.section{padding:64px 0;border-top:1px solid var(--line)}
+.section h2{margin:0 0 16px;font-size:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:12px 0 0;list-style:none}
+.chip{padding:8px 12px;background:var(--ui);border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.section-head{display:flex;gap:12px;align-items:center;justify-content:space-between}
+#busca{flex:0 0 260px;max-width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.hero-text h1{font-size:36px}}
+.card{
+  border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px;
+  display:flex;flex-direction:column;gap:10px;transition:transform .2s ease, box-shadow .2s ease
+}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:6px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.card .actions{margin-top:auto;display:flex;gap:10px}
+.site-footer{padding:36px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted)}
+.contact .links{display:flex;gap:12px;flex-wrap:wrap}
+html{scroll-behavior:smooth}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(0,0,0,.6);
+  display:flex;align-items:flex-start;justify-content:center;padding:40px 16px;z-index:100;
+}
+.modal-backdrop[hidden]{display:none !important}
+.modal{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:980px;width:100%;box-shadow:0 10px 40px rgba(0,0,0,.3);overflow:hidden}
+.modal-header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+.modal-title{font-weight:600}
+.modal-body{max-height:70vh;overflow:auto;padding:0;background:var(--ui)}
+.modal-body pre{margin:0;padding:16px;line-height:1.45}
+.modal.collapsed .modal-body{display:none}

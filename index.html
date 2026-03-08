@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="brand">Yuri</a>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+      <button id="themeToggle" class="btn ghost">Tema</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Desenvolvedor(a) de Software</h1>
+        <p>Crio produtos digitais limpos, acessíveis e focados em resultado.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projetos">Ver projetos</a>
+          <a class="btn ghost" href="#contato">Fale comigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Sobre</h2>
+      <p>My name is Yuri, I’m 20 years old. I have experience with Python, Java, and other languages, and I’ve led several projects as a team lead.</p>
+      <ul class="chips" id="skills">
+        <li class="chip">JavaScript</li>
+        <li class="chip">Python</li>
+        <li class="chip">React</li>
+        <li class="chip">Node.js</li>
+        <li class="chip">FastAPI</li>
+      </ul>
+      <h3 style="margin-top:18px">Languages</h3>
+      <ul class="chips">
+        <li class="chip">English</li>
+        <li class="chip">Portuguese</li>
+        <li class="chip">Spanish</li>
+      </ul>
+    </div>
+  </section>
+  <section id="projetos" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Projetos</h2>
+        <input id="busca" type="search" placeholder="Buscar projetos">
+      </div>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+  <section id="contato" class="section">
+    <div class="container contact">
+      <h2>Contato</h2>
+      <div class="links">
+        <a class="btn primary" href="mailto:Dellastodas05@Hotmail.com">Email</a>
+        <a class="btn ghost" target="_blank" href="https://github.com/YuriLC05">GitHub</a>
+        <a class="btn ghost" target="_blank" href="https://www.linkedin.com/in/yuri-cortes-96939633a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="ano"></span> Yuri. Todos os direitos reservados.</p>
+  </div>
+</footer>
+<div id="codeModal" class="modal-backdrop" hidden>
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title" id="codeTitle">Código</div>
+      <div class="modal-actions">
+        <button id="copyCode" class="btn primary">Copiar</button>
+        <button id="minimizeModal" class="btn ghost">Minimizar</button>
+        <button id="closeModal" class="btn ghost">Fechar</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <pre><code id="codeBlock"></code></pre>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</body>
+</html>
